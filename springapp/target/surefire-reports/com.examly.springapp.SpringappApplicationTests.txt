@@ -1,72 +1,44 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 65, Failures: 47, Errors: 0, Skipped: 0, Time elapsed: 5.432 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day6_test_AttendanceController_File_Exists  Time elapsed: 0.01 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_AttendanceController_File_Exists(SpringappApplicationTests.java:234)
+Tests run: 65, Failures: 40, Errors: 0, Skipped: 0, Time elapsed: 5.349 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_RequestMapping  Time elapsed: 0.013 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on AttendanceController (class or methods) ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_RequestMapping(SpringappApplicationTests.java:331)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MemberController_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MemberController_File_Exists(SpringappApplicationTests.java:241)
+com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_PathVariable  Time elapsed: 0.026 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable annotation found in any method parameter of AttendanceController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_PathVariable(SpringappApplicationTests.java:361)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MembershipController_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MembershipController_File_Exists(SpringappApplicationTests.java:247)
+com.examly.springapp.SpringappApplicationTests.Day7_test_MemberController_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on MemberController (class or methods) ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_MemberController_Has_RequestMapping(SpringappApplicationTests.java:393)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MembershipTypeController_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MembershipTypeController_File_Exists(SpringappApplicationTests.java:254)
+com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on MembershipController (class or methods) ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_RequestMapping(SpringappApplicationTests.java:425)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_PaymentController_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_PaymentController_File_Exists(SpringappApplicationTests.java:260)
+com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_PathVariable  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of MembershipController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_PathVariable(SpringappApplicationTests.java:455)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_PaymentController_Has_RestController_Annotation  Time elapsed: 0.017 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ StockEntry class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_PaymentController_Has_RestController_Annotation(SpringappApplicationTests.java:283)
+com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipTypeController_Has_PathVariable  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of MembershipTypeController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipTypeController_Has_PathVariable(SpringappApplicationTests.java:484)
 
-com.examly.springapp.SpringappApplicationTests.Day6_test_MemberController_Has_RestController_Annotation  Time elapsed: 0.005 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ MemberController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day6_test_MemberController_Has_RestController_Annotation(SpringappApplicationTests.java:303)
+com.examly.springapp.SpringappApplicationTests.Day7_test_Payment_Has_RequestMapping  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @RequestMapping found on PaymentController (class or methods) ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_Payment_Has_RequestMapping(SpringappApplicationTests.java:516)
 
-com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_RequestMapping  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ AttendanceController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_RequestMapping(SpringappApplicationTests.java:334)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_PathVariable  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ AttendanceController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_AttendanceController_Has_PathVariable(SpringappApplicationTests.java:364)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_MemberController_Has_RequestMapping  Time elapsed: 0.006 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ MemberController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_MemberController_Has_RequestMapping(SpringappApplicationTests.java:396)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_RequestMapping  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ MembershipController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_RequestMapping(SpringappApplicationTests.java:428)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_PathVariable  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ MembershipController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipController_Has_PathVariable(SpringappApplicationTests.java:458)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipTypeController_Has_PathVariable  Time elapsed: 0.007 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ MembershipTypeController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_MembershipTypeController_Has_PathVariable(SpringappApplicationTests.java:487)
-
-com.examly.springapp.SpringappApplicationTests.Day7_test_Payment_Has_RequestMapping  Time elapsed: 0.006 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: ❌ PaymentController class not found.
-	at com.examly.springapp.SpringappApplicationTests.Day7_test_Payment_Has_RequestMapping(SpringappApplicationTests.java:519)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_AttendanceService_File_Exists  Time elapsed: 0.006 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_AttendanceService_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_AttendanceService_File_Exists(SpringappApplicationTests.java:529)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_MemberService_File_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_MemberService_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MemberService_File_Exists(SpringappApplicationTests.java:536)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_MembershipService_File_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_MembershipService_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MembershipService_File_Exists(SpringappApplicationTests.java:543)
 
@@ -74,11 +46,11 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_MembershipTypeService_F
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MembershipTypeService_File_Exists(SpringappApplicationTests.java:550)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentService_File_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentService_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentService_File_Exists(SpringappApplicationTests.java:558)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentServiceImpl_File_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentServiceImpl_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_PaymentServiceImpl_File_Exists(SpringappApplicationTests.java:565)
 
@@ -86,107 +58,107 @@ com.examly.springapp.SpringappApplicationTests.Day8_test_MemberServiceImpl_File_
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day8_test_MemberServiceImpl_File_Exists(SpringappApplicationTests.java:572)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ReturnsArray  Time elapsed: 0.058 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ReturnsArray  Time elapsed: 0.051 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ReturnsArray(SpringappApplicationTests.java:581)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_NotEmptyOrEmptyAllowed  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_NotEmptyOrEmptyAllowed  Time elapsed: 0.008 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_NotEmptyOrEmptyAllowed(SpringappApplicationTests.java:589)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ArrayReturned  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ArrayReturned  Time elapsed: 0.01 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ArrayReturned(SpringappApplicationTests.java:597)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_MaxSizeCheck  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_MaxSizeCheck  Time elapsed: 0.009 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_MaxSizeCheck(SpringappApplicationTests.java:605)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_AlwaysArray  Time elapsed: 0.008 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_AlwaysArray  Time elapsed: 0.015 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_AlwaysArray(SpringappApplicationTests.java:612)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testCreateMember_Positive  Time elapsed: 0.011 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testCreateMember_Positive  Time elapsed: 0.009 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testCreateMember_Positive(SpringappApplicationTests.java:625)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById_Positive  Time elapsed: 0.018 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById_Positive  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById_Positive(SpringappApplicationTests.java:633)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember_Positive  Time elapsed: 0.011 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember_Positive  Time elapsed: 0.033 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember_Positive(SpringappApplicationTests.java:646)
 
-com.examly.springapp.SpringappApplicationTests.testCreateMembershipType_Positive  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testCreateMembershipType_Positive  Time elapsed: 0.008 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testCreateMembershipType_Positive(SpringappApplicationTests.java:657)
 
-com.examly.springapp.SpringappApplicationTests.testUpdateMembershipType_Positive  Time elapsed: 0.008 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testUpdateMembershipType_Positive  Time elapsed: 0.009 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testUpdateMembershipType_Positive(SpringappApplicationTests.java:673)
 
-com.examly.springapp.SpringappApplicationTests.testGetAllMembershipTypes_Positive  Time elapsed: 0.008 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetAllMembershipTypes_Positive  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetAllMembershipTypes_Positive(SpringappApplicationTests.java:685)
 
-com.examly.springapp.SpringappApplicationTests.testGetMembershipTypeById_Positive  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMembershipTypeById_Positive  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMembershipTypeById_Positive(SpringappApplicationTests.java:698)
 
-com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByName  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByName  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByName(SpringappApplicationTests.java:715)
 
-com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceRange  Time elapsed: 0.031 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceRange  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceRange(SpringappApplicationTests.java:729)
 
-com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByDurationGreaterThan  Time elapsed: 0.007 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByDurationGreaterThan  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByDurationGreaterThan(SpringappApplicationTests.java:737)
 
-com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceLessThan  Time elapsed: 0.007 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceLessThan  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.testGetMembershipTypesByPriceLessThan(SpringappApplicationTests.java:750)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName(SpringappApplicationTests.java:769)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName_NotFound  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName_NotFound  Time elapsed: 0.022 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByName_NotFound(SpringappApplicationTests.java:787)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceRange  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceRange  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceRange(SpringappApplicationTests.java:801)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan_NotFound  Time elapsed: 0.009 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan_NotFound  Time elapsed: 0.007 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan_NotFound(SpringappApplicationTests.java:816)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByDurationGreaterThan_NotFound  Time elapsed: 0.01 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByDurationGreaterThan_NotFound  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByDurationGreaterThan_NotFound(SpringappApplicationTests.java:826)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan  Time elapsed: 0.025 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan  Time elapsed: 0.008 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMembershipTypesByPriceLessThan(SpringappApplicationTests.java:839)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.006 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.004 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists(SpringappApplicationTests.java:850)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists(SpringappApplicationTests.java:858)
 
-com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists(SpringappApplicationTests.java:865)
 
-com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.006 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:871)
 

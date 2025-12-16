@@ -1,4 +1,9 @@
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/SpringappApplication.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/AttendanceController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MemberController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MembershipController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/MembershipTypeController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/PaymentController.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Attendance.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Member.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Membership.java
