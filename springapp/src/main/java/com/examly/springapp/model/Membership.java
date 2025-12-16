@@ -1,5 +1,7 @@
 package com.examly.springapp.model;
 
+import java.sql.Date;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -9,48 +11,48 @@ import jakarta.persistence.Id;
 public class Membership {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int membershipId;
-    private int memberId;
-    private int typeId;
-    private String startDate;
-    private String endDate;
+    private long membershipId;
+    private long memberId;
+    private long typeId;
+    private Date startDate;
+    private Date endDate;
     public Membership() {
     }
-    public Membership(int membershipId, int memberId, int typeId, String startDate, String endDate) {
+    public Membership(long membershipId, long memberId, long typeId, Date startDate, Date endDate) {
         this.membershipId = membershipId;
         this.memberId = memberId;
         this.typeId = typeId;
         this.startDate = startDate;
         this.endDate = endDate;
     }
-    public int getMembershipId() {
+    public long getMembershipId() {
         return membershipId;
     }
-    public void setMembershipId(int membershipId) {
+    public void setMembershipId(long membershipId) {
         this.membershipId = membershipId;
     }
-    public int getMemberId() {
+    public long getMemberId() {
         return memberId;
     }
-    public void setMemberId(int memberId) {
+    public void setMemberId(long memberId) {
         this.memberId = memberId;
     }
-    public int getTypeId() {
+    public long getTypeId() {
         return typeId;
     }
-    public void setTypeId(int typeId) {
+    public void setTypeId(long typeId) {
         this.typeId = typeId;
     }
-    public String getStartDate() {
+    public Date getStartDate() {
         return startDate;
     }
-    public void setStartDate(String startDate) {
+    public void setStartDate(Date startDate) {
         this.startDate = startDate;
     }
-    public String getEndDate() {
+    public Date getEndDate() {
         return endDate;
     }
-    public void setEndDate(String endDate) {
+    public void setEndDate(Date endDate) {
         this.endDate = endDate;
     }
 }

@@ -1,5 +1,8 @@
 package com.examly.springapp.model;
 
+import java.sql.Date;
+import java.sql.Time;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -9,48 +12,48 @@ import jakarta.persistence.Id;
 public class Attendance {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int attendanceId;
+    private long attendanceId;
     public Attendance() {
     }
-    private int memberId;
-    private String date;
-    private String checkInTime;
-    private String checkOutTime;
-    public Attendance(int attendanceId, int memberId, String date, String checkInTime, String checkOutTime) {
+    private long memberId;
+    private Date date;
+    private Time checkInTime;
+    private Time checkOutTime;
+    public Attendance(long attendanceId, int memberId, Date date, Time checkInTime, Time checkOutTime) {
         this.attendanceId = attendanceId;
         this.memberId = memberId;
         this.date = date;
         this.checkInTime = checkInTime;
         this.checkOutTime = checkOutTime;
     }
-    public int getAttendanceId() {
+    public long getAttendanceId() {
         return attendanceId;
     }
-    public void setAttendanceId(int attendanceId) {
+    public void setAttendanceId(long attendanceId) {
         this.attendanceId = attendanceId;
     }
-    public int getMemberId() {
+    public long getMemberId() {
         return memberId;
     }
-    public void setMemberId(int memberId) {
+    public void setMemberId(long memberId) {
         this.memberId = memberId;
     }
-    public String getDate() {
+    public Date getDate() {
         return date;
     }
-    public void setDate(String date) {
+    public void setDate(Date date) {
         this.date = date;
     }
-    public String getCheckInTime() {
+    public Time getCheckInTime() {
         return checkInTime;
     }
-    public void setCheckInTime(String checkInTime) {
+    public void setCheckInTime(Time checkInTime) {
         this.checkInTime = checkInTime;
     }
-    public String getCheckOutTime() {
+    public Time getCheckOutTime() {
         return checkOutTime;
     }
-    public void setCheckOutTime(String checkOutTime) {
+    public void setCheckOutTime(Time checkOutTime) {
         this.checkOutTime = checkOutTime;
     }
 }

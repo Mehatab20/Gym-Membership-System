@@ -9,22 +9,22 @@ import jakarta.persistence.Id;
 public class MembershipType {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int typeId;
+    private long typeId;
     private String typeName;
-    private double price;
+    private float price;
     private int durationInMonths;
     public MembershipType() {
     }
-    public MembershipType(int typeId, String typeName, double price, int durationInMonths) {
+    public MembershipType(long typeId, String typeName, float price, int durationInMonths) {
         this.typeId = typeId;
         this.typeName = typeName;
         this.price = price;
         this.durationInMonths = durationInMonths;
     }
-    public int getTypeId() {
+    public long getTypeId() {
         return typeId;
     }
-    public void setTypeId(int typeId) {
+    public void setTypeId(long typeId) {
         this.typeId = typeId;
     }
     public String getTypeName() {
@@ -33,10 +33,10 @@ public class MembershipType {
     public void setTypeName(String typeName) {
         this.typeName = typeName;
     }
-    public double getPrice() {
+    public float getPrice() {
         return price;
     }
-    public void setPrice(double price) {
+    public void setPrice(float price) {
         this.price = price;
     }
     public int getDurationInMonths() {

@@ -1,5 +1,7 @@
 package com.examly.springapp.model;
 
+import java.sql.Date;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -9,40 +11,40 @@ import jakarta.persistence.Id;
 public class Payment {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int paymentId;
-    private double amount;
-    private String paymentDate;
-    private int memberId;
+    private long paymentId;
+    private float amount;
+    private Date paymentDate;
+    private long memberId;
     public Payment() {
     }
-    public Payment(int paymentId, double amount, String paymentDate, int memberId) {
+    public Payment(long paymentId, float amount, Date paymentDate, long memberId) {
         this.paymentId = paymentId;
         this.amount = amount;
         this.paymentDate = paymentDate;
         this.memberId = memberId;
     }
-    public int getPaymentId() {
+    public long getPaymentId() {
         return paymentId;
     }
-    public void setPaymentId(int paymentId) {
+    public void setPaymentId(long paymentId) {
         this.paymentId = paymentId;
     }
-    public double getAmount() {
+    public float getAmount() {
         return amount;
     }
-    public void setAmount(double amount) {
+    public void setAmount(float amount) {
         this.amount = amount;
     }
-    public String getPaymentDate() {
+    public Date getPaymentDate() {
         return paymentDate;
     }
-    public void setPaymentDate(String paymentDate) {
+    public void setPaymentDate(Date paymentDate) {
         this.paymentDate = paymentDate;
     }
-    public int getMemberId() {
+    public long getMemberId() {
         return memberId;
     }
-    public void setMemberId(int memberId) {
+    public void setMemberId(long memberId) {
         this.memberId = memberId;
     } 
 }
