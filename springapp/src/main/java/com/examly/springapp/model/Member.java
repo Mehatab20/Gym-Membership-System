@@ -9,20 +9,20 @@ import jakarta.persistence.Id;
 public class Member {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long memberId; 
+    private Long memberId; 
     private String name;
     private String email;
     public Member() {
     }
-    public Member(long memberId, String name, String email) {
+    public Member(Long memberId, String name, String email) {
         this.memberId = memberId;
         this.name = name;
         this.email = email;
     }
-    public long getMemberId() {
+    public Long getMemberId() {
         return memberId;
     }
-    public void setMemberId(long memberId) {
+    public void setMemberId(Long memberId) {
         this.memberId = memberId;
     }
     public String getName() {

@@ -1,6 +1,6 @@
 package com.examly.springapp.model;
 
-import java.sql.Date;
+import java.time.LocalDate;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -11,22 +11,22 @@ import jakarta.persistence.Id;
 public class Payment {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long paymentId;
+    private Long paymentId;
     private float amount;
-    private Date paymentDate;
-    private long memberId;
+    private LocalDate paymentDate;
+    private Long memberId;
     public Payment() {
     }
-    public Payment(long paymentId, float amount, Date paymentDate, long memberId) {
+    public Payment(Long paymentId, float amount, LocalDate paymentDate, Long memberId) {
         this.paymentId = paymentId;
         this.amount = amount;
         this.paymentDate = paymentDate;
         this.memberId = memberId;
     }
-    public long getPaymentId() {
+    public Long getPaymentId() {
         return paymentId;
     }
-    public void setPaymentId(long paymentId) {
+    public void setPaymentId(Long paymentId) {
         this.paymentId = paymentId;
     }
     public float getAmount() {
@@ -35,16 +35,16 @@ public class Payment {
     public void setAmount(float amount) {
         this.amount = amount;
     }
-    public Date getPaymentDate() {
+    public LocalDate getPaymentDate() {
         return paymentDate;
     }
-    public void setPaymentDate(Date paymentDate) {
+    public void setPaymentDate(LocalDate paymentDate) {
         this.paymentDate = paymentDate;
     }
-    public long getMemberId() {
+    public Long getMemberId() {
         return memberId;
     }
-    public void setMemberId(long memberId) {
+    public void setMemberId(Long memberId) {
         this.memberId = memberId;
     } 
 }

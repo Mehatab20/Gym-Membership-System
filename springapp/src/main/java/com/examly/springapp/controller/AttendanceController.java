@@ -1,16 +1,34 @@
 package com.examly.springapp.controller;
 
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.examly.springapp.model.Attendance;
+import com.examly.springapp.service.AttendanceService;
 
 @RestController
 @RequestMapping("/api/attendance")
 public class AttendanceController {
 
+    @Autowired
+    private AttendanceService as;
+
+    @PostMapping
+    public ResponseEntity<Attendance> addAttendance(@RequestBody Attendance attendance){
+        return new ResponseEntity<>(as.addAttendance(attendance),HttpStatus.CREATED);
+    }
+
     @GetMapping("/{id}")
-    public String getAttendance(@PathVariable Long id){
-        return "ok";
+    public ResponseEntity<Optional<Attendance>> getAttendance(@PathVariable Long id){
+        return new ResponseEntity<>(as.getAttendance(id),HttpStatus.OK);
     }
 }
