@@ -13,12 +13,12 @@ public class Attendance {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long attendanceId;
-    public Attendance() {
-    }
     private Long memberId;
     private LocalDate date;
     private LocalTime checkInTime;
     private LocalTime checkOutTime;
+    public Attendance() {
+    }
     public Attendance(Long attendanceId, Long memberId, LocalDate date, LocalTime checkInTime, LocalTime checkOutTime) {
         this.attendanceId = attendanceId;
         this.memberId = memberId;
