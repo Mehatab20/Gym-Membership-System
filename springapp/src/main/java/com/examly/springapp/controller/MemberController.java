@@ -1,14 +1,11 @@
 package com.examly.springapp.controller;
 
-import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
-import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -24,26 +21,38 @@ import com.examly.springapp.service.MemberService;
 @RequestMapping("/api/members")
 public class MemberController {
 
-    @Autowired
-    private MemberService ms;
+  @Autowired
+  private MemberService ms;
 
-    @GetMapping("/page/{page}/{size}")
-    public ResponseEntity<List<Member>> getPaginatedMembers(@PathVariable int page,@PathVariable int size){
-        return new ResponseEntity<>(ms.getPaginatedMembers(page, size),HttpStatus.OK);
-    }
+  @GetMapping("/page/{page}/{size}")
+  public ResponseEntity<List<Member>> getPaginatedMembers(@PathVariable int page,@PathVariable int size){
+    return new ResponseEntity<>(ms.getPaginatedMembers(page, size),HttpStatus.OK);
+  }
 
-    @PostMapping
-    public ResponseEntity<Member> addMember(@RequestBody Member member){
-        return new ResponseEntity<>(ms.addMember(member), HttpStatus.CREATED);
-    }
+  @PostMapping
+  public ResponseEntity<Member> addMember(@RequestBody Member member){
+    return new ResponseEntity<>(ms.addMember(member), HttpStatus.CREATED);
+  }
 
-    @GetMapping("/{id}")
-    public ResponseEntity<Optional<Member>> getMemberById(@PathVariable Long id){
-        return new ResponseEntity<>(ms.getMember(id),HttpStatus.OK);
-    }
+  @GetMapping
+  public ResponseEntity<List<Member>> getMembers(){
+    return new ResponseEntity<>(ms.getMembers(),HttpStatus.OK);
+  }
 
-    @PutMapping("/{id}")
-    public ResponseEntity<Member> updateMember(@PathVariable Long id,@RequestBody Member member){
-        return new ResponseEntity<>(ms.updateMember(id,member),HttpStatus.OK);
-    }
+  @GetMapping("/{id}")
+  public ResponseEntity<Member> getMemberById(@PathVariable Long id){
+    return new ResponseEntity<>(ms.getMember(id),HttpStatus.OK);
+  }
+
+  @PutMapping("/{id}")
+  public ResponseEntity<Member> updateMember(@PathVariable Long id,@RequestBody Member member){
+    return new ResponseEntity<>(ms.updateMember(id,member),HttpStatus.OK);
+  }
+
+  @DeleteMapping("/{id}")
+  public ResponseEntity<Void> deleteMamberById(@PathVariable Long id){
+    ms.deleteMemberById(id);
+    return new ResponseEntity<>(null,HttpStatus.OK);
+  }
 }
+

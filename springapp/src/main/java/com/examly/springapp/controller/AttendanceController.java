@@ -1,6 +1,6 @@
 package com.examly.springapp.controller;
 
-import java.util.Optional;
+import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -19,16 +19,22 @@ import com.examly.springapp.service.AttendanceService;
 @RequestMapping("/api/attendance")
 public class AttendanceController {
 
-    @Autowired
-    private AttendanceService as;
+  @Autowired
+  private AttendanceService as;
 
-    @PostMapping
-    public ResponseEntity<Attendance> addAttendance(@RequestBody Attendance attendance){
-        return new ResponseEntity<>(as.addAttendance(attendance),HttpStatus.CREATED);
-    }
+  @PostMapping
+  public ResponseEntity<Attendance> addAttendance(@RequestBody Attendance attendance){
+    return new ResponseEntity<>(as.addAttendance(attendance),HttpStatus.CREATED);
+  }
 
-    @GetMapping("/{id}")
-    public ResponseEntity<Optional<Attendance>> getAttendance(@PathVariable Long id){
-        return new ResponseEntity<>(as.getAttendance(id),HttpStatus.OK);
-    }
+  @GetMapping
+  public ResponseEntity<List<Attendance>> getAllAttendance(){
+    return new ResponseEntity<>(as.getAllAttendance(),HttpStatus.OK);
+  }
+
+  @GetMapping("/{id}")
+  public ResponseEntity<Attendance> getAttendance(@PathVariable Long id){
+    return new ResponseEntity<>(as.getAttendance(id),HttpStatus.OK);
+  }
 }
+

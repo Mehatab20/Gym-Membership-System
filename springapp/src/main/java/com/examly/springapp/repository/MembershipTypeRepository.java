@@ -18,8 +18,8 @@ public interface MembershipTypeRepository extends JpaRepository<MembershipType, 
     @Query("SELECT m FROM MembershipType m WHERE m.price BETWEEN :min AND :max ORDER BY m.typeId ASC")
     public List<MembershipType> getMembershipTypesByPriceRange(@Param("min") Float min,@Param("max") Float max);
     
-    @Query("SELECT m FROM MembershipType m WHERE m.durationInMonths > :value ORDER BY m.typeId ASC")
-    public List<MembershipType> getMembershipTypesByDurationGreaterThan(@Param("value") Integer value);
+    @Query("SELECT m FROM MembershipType m WHERE m.durationInMonths > :duration ORDER BY m.typeId ASC")
+    public List<MembershipType> getMembershipTypesByDurationGreaterThan(@Param("duration") Integer duration);
     
     @Query("SELECT m FROM MembershipType m WHERE m.price < :value ORDER BY m.typeId ASC")
     public List<MembershipType> getMembershipTypesByPriceLessThan(@Param("value") Float value);

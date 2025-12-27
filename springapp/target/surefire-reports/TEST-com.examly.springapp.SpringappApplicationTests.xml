@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="4.919" tests="65" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.examly.springapp.SpringappApplicationTests" time="5.189" tests="65" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -14,7 +14,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter4192815936806546052.jar /home/coder/project/workspace/springapp/target/surefire 2025-12-24T04-20-47_888-jvmRun1 surefire279021470855046435tmp surefire_05846921266660951572tmp"/>
+    <property name="sun.java.command" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter13277565346095412734.jar /home/coder/project/workspace/springapp/target/surefire 2025-12-27T10-21-15_795-jvmRun1 surefire10322525955966363966tmp surefire_0180036604321309101tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/home/coder/project/workspace/springapp/target/test-classes:/home/coder/project/workspace/springapp/target/classes:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.4.12/spring-boot-starter-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter/3.4.12/spring-boot-starter-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.4.12/spring-boot-starter-logging-3.4.12.jar:/home/coder/.m2/repository/ch/qos/logback/logback-classic/1.5.21/logback-classic-1.5.21.jar:/home/coder/.m2/repository/ch/qos/logback/logback-core/1.5.21/logback-core-1.5.21.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/coder/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/coder/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/coder/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/coder/.m2/repository/org/yaml/snakeyaml/2.3/snakeyaml-2.3.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.4.12/spring-boot-starter-jdbc-3.4.12.jar:/home/coder/.m2/repository/com/zaxxer/HikariCP/5.1.0/HikariCP-5.1.0.jar:/home/coder/.m2/repository/org/springframework/spring-jdbc/6.2.14/spring-jdbc-6.2.14.jar:/home/coder/.m2/repository/org/hibernate/orm/hibernate-core/6.6.36.Final/hibernate-core-6.6.36.Final.jar:/home/coder/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/coder/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/coder/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/coder/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/coder/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/coder/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/coder/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/coder/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/coder/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/coder/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/coder/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/coder/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-jpa/3.4.12/spring-data-jpa-3.4.12.jar:/home/coder/.m2/repository/org/springframework/data/spring-data-commons/3.4.12/spring-data-commons-3.4.12.jar:/home/coder/.m2/repository/org/springframework/spring-orm/6.2.14/spring-orm-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-context/6.2.14/spring-context-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-aop/6.2.14/spring-aop-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-tx/6.2.14/spring-tx-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-beans/6.2.14/spring-beans-6.2.14.jar:/home/coder/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/coder/.m2/repository/org/springframework/spring-aspects/6.2.14/spring-aspects-6.2.14.jar:/home/coder/.m2/repository/org/aspectj/aspectjweaver/1.9.25/aspectjweaver-1.9.25.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.4.12/spring-boot-starter-web-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.4.12/spring-boot-starter-json-3.4.12.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.5/jackson-databind-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.5/jackson-annotations-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.5/jackson-core-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.5/jackson-datatype-jdk8-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.5/jackson-datatype-jsr310-2.18.5.jar:/home/coder/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.5/jackson-module-parameter-names-2.18.5.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.4.12/spring-boot-starter-tomcat-3.4.12.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.49/tomcat-embed-core-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.49/tomcat-embed-el-10.1.49.jar:/home/coder/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.49/tomcat-embed-websocket-10.1.49.jar:/home/coder/.m2/repository/org/springframework/spring-web/6.2.14/spring-web-6.2.14.jar:/home/coder/.m2/repository/io/micrometer/micrometer-observation/1.14.13/micrometer-observation-1.14.13.jar:/home/coder/.m2/repository/io/micrometer/micrometer-commons/1.14.13/micrometer-commons-1.14.13.jar:/home/coder/.m2/repository/org/springframework/spring-webmvc/6.2.14/spring-webmvc-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-expression/6.2.14/spring-expression-6.2.14.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-devtools/3.4.12/spring-boot-devtools-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot/3.4.12/spring-boot-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.4.12/spring-boot-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.4.12/spring-boot-starter-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test/3.4.12/spring-boot-test-3.4.12.jar:/home/coder/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.4.12/spring-boot-test-autoconfigure-3.4.12.jar:/home/coder/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/coder/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/coder/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/coder/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/coder/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/coder/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/coder/.m2/repository/org/assertj/assertj-core/3.26.3/assertj-core-3.26.3.jar:/home/coder/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/coder/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter/5.11.4/junit-jupiter-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.11.4/junit-jupiter-api-5.11.4.jar:/home/coder/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-commons/1.11.4/junit-platform-commons-1.11.4.jar:/home/coder/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.11.4/junit-jupiter-params-5.11.4.jar:/home/coder/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.11.4/junit-jupiter-engine-5.11.4.jar:/home/coder/.m2/repository/org/junit/platform/junit-platform-engine/1.11.4/junit-platform-engine-1.11.4.jar:/home/coder/.m2/repository/org/mockito/mockito-core/5.14.2/mockito-core-5.14.2.jar:/home/coder/.m2/repository/net/bytebuddy/byte-buddy-agent/1.15.11/byte-buddy-agent-1.15.11.jar:/home/coder/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/coder/.m2/repository/org/mockito/mockito-junit-jupiter/5.14.2/mockito-junit-jupiter-5.14.2.jar:/home/coder/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/coder/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/coder/.m2/repository/org/springframework/spring-core/6.2.14/spring-core-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-jcl/6.2.14/spring-jcl-6.2.14.jar:/home/coder/.m2/repository/org/springframework/spring-test/6.2.14/spring-test-6.2.14.jar:/home/coder/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,12 +31,12 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
-    <property name="surefire.real.class.path" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter4192815936806546052.jar"/>
+    <property name="surefire.real.class.path" value="/home/coder/project/workspace/springapp/target/surefire/surefirebooter13277565346095412734.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.17+10-Debian-1deb11u1"/>
     <property name="user.name" value="coder"/>
     <property name="path.separator" value=":"/>
-    <property name="os.version" value="6.6.105+"/>
+    <property name="os.version" value="6.1.123+"/>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
@@ -48,7 +48,7 @@
     <property name="user.dir" value="/home/coder/project/workspace/springapp"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="6294"/>
+    <property name="PID" value="42436"/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="UTF-8"/>
     <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
@@ -59,10 +59,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.36">
-    <system-out><![CDATA[04:20:48.705 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-04:20:48.811 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
-04:20:48.923 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+  <testcase name="Day3_test_Controller_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.357">
+    <system-out><![CDATA[10:21:18.731 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:21:18.815 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
+10:21:18.920 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -73,20 +73,20 @@
 
  :: Spring Boot ::               (v3.4.12)
 
-2025-12-24T04:20:49.125Z  INFO 6294 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 6294 (started by coder in /home/coder/project/workspace/springapp)
-2025-12-24T04:20:49.126Z  INFO 6294 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
-2025-12-24T04:20:49.691Z  INFO 6294 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-12-24T04:20:49.740Z  INFO 6294 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 5 JPA repository interfaces.
-2025-12-24T04:20:50.045Z  INFO 6294 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-12-24T04:20:50.080Z  INFO 6294 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
-2025-12-24T04:20:50.103Z  INFO 6294 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-12-24T04:20:50.294Z  INFO 6294 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-12-24T04:20:50.316Z  INFO 6294 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-12-24T04:20:50.475Z  INFO 6294 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15d88c10
-2025-12-24T04:20:50.476Z  INFO 6294 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-12-24T04:20:50.492Z  WARN 6294 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-12-24T04:20:50.493Z  WARN 6294 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
-2025-12-24T04:20:50.512Z  INFO 6294 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-12-27T10:21:19.104Z  INFO 42436 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 42436 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-27T10:21:19.105Z  INFO 42436 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T10:21:19.612Z  INFO 42436 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T10:21:19.658Z  INFO 42436 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 5 JPA repository interfaces.
+2025-12-27T10:21:19.909Z  INFO 42436 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T10:21:19.943Z  INFO 42436 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T10:21:19.966Z  INFO 42436 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T10:21:20.133Z  INFO 42436 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T10:21:20.151Z  INFO 42436 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T10:21:20.402Z  INFO 42436 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@73b74615
+2025-12-27T10:21:20.404Z  INFO 42436 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T10:21:20.419Z  WARN 42436 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-27T10:21:20.419Z  WARN 42436 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-27T10:21:20.434Z  INFO 42436 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0
@@ -94,145 +94,366 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-12-24T04:20:51.146Z  INFO 6294 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-Hibernate: drop table if exists attendance
-Hibernate: drop table if exists member
-Hibernate: drop table if exists membership
-Hibernate: drop table if exists membership_type
-Hibernate: drop table if exists payment
-Hibernate: create table attendance (check_in_time time(6), check_out_time time(6), date date, attendance_id bigint not null auto_increment, member_id bigint, primary key (attendance_id)) engine=InnoDB
-Hibernate: create table member (member_id bigint not null auto_increment, email varchar(255), name varchar(255), primary key (member_id)) engine=InnoDB
-Hibernate: create table membership (end_date date, start_date date, member_id bigint, membership_id bigint not null auto_increment, type_id bigint, primary key (membership_id)) engine=InnoDB
-Hibernate: create table membership_type (duration_in_months integer not null, price float(23) not null, type_id bigint not null auto_increment, type_name varchar(255), primary key (type_id)) engine=InnoDB
-Hibernate: create table payment (amount float(23) not null, payment_date date, member_id bigint, payment_id bigint not null auto_increment, primary key (payment_id)) engine=InnoDB
-2025-12-24T04:20:51.299Z  INFO 6294 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-12-24T04:20:51.587Z  INFO 6294 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
-2025-12-24T04:20:52.020Z  WARN 6294 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-12-24T04:20:52.379Z  INFO 6294 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2025-12-24T04:20:52.379Z  INFO 6294 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2025-12-24T04:20:52.381Z  INFO 6294 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
-2025-12-24T04:20:52.403Z  INFO 6294 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.49 seconds (process running for 4.309)
+2025-12-27T10:21:21.022Z  INFO 42436 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table member_attendance (member_id bigint not null, attendance_id bigint not null) engine=InnoDB
+Hibernate: create table member_memberships (member_id bigint not null, membership_id bigint not null) engine=InnoDB
+Hibernate: create table member_payments (member_id bigint not null, payment_id bigint not null) engine=InnoDB
+Hibernate: create table membership_payments (membership_id bigint not null, payment_id bigint not null) engine=InnoDB
+Hibernate: create table membershiptype_memberships (type_id bigint not null, membership_id bigint not null) engine=InnoDB
+Hibernate: alter table member_attendance drop index UK49uhx17295yw694804xs3ohea
+Hibernate: alter table member_attendance add constraint UK49uhx17295yw694804xs3ohea unique (attendance_id)
+Hibernate: alter table member_memberships drop index UKsvfdrf519ypla8j8r4j0xptce
+Hibernate: alter table member_memberships add constraint UKsvfdrf519ypla8j8r4j0xptce unique (membership_id)
+Hibernate: alter table member_payments drop index UK3pplgmjb1hrbrdfila7o4g28i
+Hibernate: alter table member_payments add constraint UK3pplgmjb1hrbrdfila7o4g28i unique (payment_id)
+Hibernate: alter table membership_payments drop index UK3s0o11np6l1kghmbu07uo03c1
+Hibernate: alter table membership_payments add constraint UK3s0o11np6l1kghmbu07uo03c1 unique (payment_id)
+Hibernate: alter table membershiptype_memberships drop index UKrlg03kby4ay9ugp8o70jfjj9k
+Hibernate: alter table membershiptype_memberships add constraint UKrlg03kby4ay9ugp8o70jfjj9k unique (membership_id)
+Hibernate: alter table member_attendance add constraint FKdjmhb6ev8oe3o7l0bdg8e9nle foreign key (attendance_id) references attendance (attendance_id)
+Hibernate: alter table member_attendance add constraint FK1e6qvw2q8j0ilyl5rp8r1mj90 foreign key (member_id) references member (member_id)
+Hibernate: alter table member_memberships add constraint FKs5b7d1jq30cjyioq6caeq3wf8 foreign key (membership_id) references membership (membership_id)
+Hibernate: alter table member_memberships add constraint FKh60ijdy420mp9o41tqp8dbmlb foreign key (member_id) references member (member_id)
+Hibernate: alter table member_payments add constraint FKi8h82thyx2tgenkh7tec6f1br foreign key (payment_id) references payment (payment_id)
+Hibernate: alter table member_payments add constraint FKblrtr5xaely00vreqvh3xwnud foreign key (member_id) references member (member_id)
+Hibernate: alter table membership_payments add constraint FKcxtxl7aau9geqcnrgpowc3oj5 foreign key (payment_id) references payment (payment_id)
+Hibernate: alter table membership_payments add constraint FKcct64rl24nwh2tg0ha2e8un83 foreign key (membership_id) references membership (membership_id)
+Hibernate: alter table membershiptype_memberships add constraint FK5dpxjewgn2s2t1wfwci0osdwa foreign key (membership_id) references membership (membership_id)
+Hibernate: alter table membershiptype_memberships add constraint FKej7ybqvym238fqgmc81pry7te foreign key (type_id) references membership_type (type_id)
+2025-12-27T10:21:21.686Z  INFO 42436 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T10:21:21.948Z  INFO 42436 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-27T10:21:22.336Z  WARN 42436 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T10:21:22.604Z  INFO 42436 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T10:21:22.605Z  INFO 42436 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T10:21:22.606Z  INFO 42436 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-12-27T10:21:22.626Z  INFO 42436 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 3.714 seconds (process running for 4.423)
 ]]></system-out>
   </testcase>
-  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day3_test_Service_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day3_test_Repository_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day3_test_Model_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day3_test_Service_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day3_test_Repository_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day4_test_AttendanceModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day4_test_MemberModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
   <testcase name="Day4_test_MembershipModel_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day4_test_MembershipType_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day4_test_Payment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day4_test_Payment_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day4_test_Payment_Has_Id_Annotation_On_Field" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day5_testAttendanceRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day5_testMemberRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day5_testMembershipRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day5_testMembershipTypeRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_MembershipType_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day4_test_Payment_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day4_test_Payment_Has_Entity_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day4_test_Payment_Has_Id_Annotation_On_Field" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_testAttendanceRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_testMemberRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_testMembershipRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_testMembershipTypeRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day5_testPaymentRepository_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day5_test_PaymentRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day5_test_MemberRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day6_test_AttendanceController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day6_test_MemberController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.004"/>
-  <testcase name="Day6_test_MembershipController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.01"/>
-  <testcase name="Day6_test_MembershipTypeController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day5_test_PaymentRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day5_test_MemberRepository_Has_Repository_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_AttendanceController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_MemberController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day6_test_MembershipController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day6_test_MembershipTypeController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day6_test_PaymentController_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day6_test_PaymentController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day6_test_MemberController_Has_RestController_Annotation" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day7_test_AttendanceController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day7_test_AttendanceController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.006"/>
-  <testcase name="Day7_test_MemberController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day7_test_MembershipController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_AttendanceController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_MemberController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day7_test_MembershipController_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
   <testcase name="Day7_test_MembershipController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day7_test_MembershipTypeController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day7_test_MembershipTypeController_Has_PathVariable" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day7_test_Payment_Has_RequestMapping" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
-  <testcase name="Day8_test_AttendanceService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day8_test_AttendanceService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_MemberService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_MembershipService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_MembershipTypeService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_PaymentService_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_PaymentServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day8_test_MemberServiceImpl_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day9_testPagination_ReturnsArray" classname="com.examly.springapp.SpringappApplicationTests" time="0.178">
+  <testcase name="Day9_testPagination_ReturnsArray" classname="com.examly.springapp.SpringappApplicationTests" time="0.216">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 limit ?,?
+Hibernate: select count(m1_0.member_id) from member m1_0
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_NotEmptyOrEmptyAllowed" classname="com.examly.springapp.SpringappApplicationTests" time="0.01">
+  <testcase name="Day9_testPagination_NotEmptyOrEmptyAllowed" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 limit ?,?
+Hibernate: select count(m1_0.member_id) from member m1_0
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_ArrayReturned" classname="com.examly.springapp.SpringappApplicationTests" time="0.01">
+  <testcase name="Day9_testPagination_ArrayReturned" classname="com.examly.springapp.SpringappApplicationTests" time="0.022">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 limit ?,?
+Hibernate: select count(m1_0.member_id) from member m1_0
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_MaxSizeCheck" classname="com.examly.springapp.SpringappApplicationTests" time="0.014">
+  <testcase name="Day9_testPagination_MaxSizeCheck" classname="com.examly.springapp.SpringappApplicationTests" time="0.036">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 limit ?,?
+Hibernate: select count(m1_0.member_id) from member m1_0
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day9_testPagination_AlwaysArray" classname="com.examly.springapp.SpringappApplicationTests" time="0.016">
+  <testcase name="Day9_testPagination_AlwaysArray" classname="com.examly.springapp.SpringappApplicationTests" time="0.024">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 limit ?,?
 Hibernate: select count(m1_0.member_id) from member m1_0
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testCreateMember_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.066">
+  <testcase name="Day10_testCreateMember_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.058">
     <system-out><![CDATA[Hibernate: insert into member (email,name) values (?,?)
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testGetMemberById_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.018">
+  <testcase name="Day10_testGetMemberById_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 where m1_0.member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day10_testUpdateMember_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.023">
+  <testcase name="Day10_testUpdateMember_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.012">
     <system-out><![CDATA[Hibernate: select m1_0.member_id,m1_0.email,m1_0.name from member m1_0 where m1_0.member_id=?
-Hibernate: update member set email=?,name=? where member_id=?
+Hibernate: select m1_0.member_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from member_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.member_id=?
+Hibernate: select p1_0.member_id,p1_1.payment_id,p1_1.amount,p1_1.payment_date from member_payments p1_0 join payment p1_1 on p1_1.payment_id=p1_0.payment_id where p1_0.member_id=?
+Hibernate: select a1_0.member_id,a1_1.attendance_id,a1_1.check_in_time,a1_1.check_out_time,a1_1.date from member_attendance a1_0 join attendance a1_1 on a1_1.attendance_id=a1_0.attendance_id where a1_0.member_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testCreateMembershipType_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.018">
+  <testcase name="testCreateMembershipType_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.016">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 ]]></system-out>
   </testcase>
-  <testcase name="testUpdateMembershipType_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
+  <testcase name="testUpdateMembershipType_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.009">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.type_id=?
-Hibernate: update membership_type set duration_in_months=?,price=?,type_name=? where type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetAllMembershipTypes_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
+  <testcase name="testGetAllMembershipTypes_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.035">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMembershipTypeById_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.009">
+  <testcase name="testGetMembershipTypeById_Positive" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMembershipTypesByName" classname="com.examly.springapp.SpringappApplicationTests" time="0.034">
+  <testcase name="testGetMembershipTypesByName" classname="com.examly.springapp.SpringappApplicationTests" time="0.037">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.type_name=? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMembershipTypesByPriceRange" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
+  <testcase name="testGetMembershipTypesByPriceRange" classname="com.examly.springapp.SpringappApplicationTests" time="0.023">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.price between ? and ? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMembershipTypesByDurationGreaterThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.007">
+  <testcase name="testGetMembershipTypesByDurationGreaterThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.duration_in_months>? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="testGetMembershipTypesByPriceLessThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
+  <testcase name="testGetMembershipTypesByPriceLessThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.026">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.price<? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetMembershipTypesByName" classname="com.examly.springapp.SpringappApplicationTests" time="0.013">
+  <testcase name="Day12_testGetMembershipTypesByName" classname="com.examly.springapp.SpringappApplicationTests" time="0.019">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.type_name=? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetMembershipTypesByName_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.007">
+  <testcase name="Day12_testGetMembershipTypesByName_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.011">
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.type_name=? order by mt1_0.type_id
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetMembershipTypesByPriceRange" classname="com.examly.springapp.SpringappApplicationTests" time="0.014">
+  <testcase name="Day12_testGetMembershipTypesByPriceRange" classname="com.examly.springapp.SpringappApplicationTests" time="0.024">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.price between ? and ? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
   <testcase name="Day12_testGetMembershipTypesByPriceLessThan_NotFound" classname="com.examly.springapp.SpringappApplicationTests" time="0.006">
@@ -243,13 +464,34 @@ Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_
     <system-out><![CDATA[Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.duration_in_months>? order by mt1_0.type_id
 ]]></system-out>
   </testcase>
-  <testcase name="Day12_testGetMembershipTypesByPriceLessThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.014">
+  <testcase name="Day12_testGetMembershipTypesByPriceLessThan" classname="com.examly.springapp.SpringappApplicationTests" time="0.021">
     <system-out><![CDATA[Hibernate: insert into membership_type (duration_in_months,price,type_name) values (?,?,?)
 Hibernate: select mt1_0.type_id,mt1_0.duration_in_months,mt1_0.price,mt1_0.type_name from membership_type mt1_0 where mt1_0.price<? order by mt1_0.type_id
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
+Hibernate: select m1_0.type_id,m1_1.membership_id,m1_1.end_date,m1_1.start_date from membershiptype_memberships m1_0 join membership m1_1 on m1_1.membership_id=m1_0.membership_id where m1_0.type_id=?
 ]]></system-out>
   </testcase>
-  <testcase name="Day13_test_execption_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.003"/>
+  <testcase name="Day13_test_execption_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day13_test_GloabalEception_File_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
   <testcase name="Day14test_configuartion_Directory_Exists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
-  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.002"/>
+  <testcase name="Day15_testAOPLogFileExists" classname="com.examly.springapp.SpringappApplicationTests" time="0.001"/>
 </testsuite>
